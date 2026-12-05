@@ -1,0 +1,6 @@
+{
+  "name": "KaosBox — Vending Machine Baju Kustom",
+  "description": "Aplikasi kiosk vending machine baju kustom dengan pilihan model baju, koleksi Designku siap cetak, dan QR Code upload desain langsung dari HP customer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
